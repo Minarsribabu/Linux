@@ -1,0 +1,11 @@
+Linux Fundamentals
+	Terminal-used to access/control the system using CLI;
+	ls-used to list the files in the directory/folder
+	cd- used to change the current directory
+	cd .. --previous working directory
+	cd . -- back to home directory
+	pwd - shows the present working directory details
+	where -- used to know the path of any file/executables
+	ex: where python3
+	C:~\~\~\python3.exe
+
