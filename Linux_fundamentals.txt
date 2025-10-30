@@ -1,11 +1,48 @@
 Linux Fundamentals
 	Terminal-used to access/control the system using CLI;
+	
 	ls-used to list the files in the directory/folder
+	ls -a --used to know hidden files in the folder
+	ls -l --long listing format, which gives detailed information.
+	ex: -rw-r--r--  1 user user  1024 Oct 30 10:15 file1.txt
+	-rw-r--r-- -->File permissions
+	1 --> no.of links
+	user --> Owner Name
+	user --> Group Name
+	1024 --> file size in bits
+	Oct 30 10:15 --> last modified date and time
+	file1.txt -->file name
+	ls -R --> shows the contents of the current directoryand all its sub directories. R stands for recursion(list everything inside current and all subdirectories recursively.)
+	ls -lR --> long format + recursive, gives detailed info for every file in every folder.
+	ls -aR --> ls -aR → shows hidden files recursively.
+	ls -lhR --> human-readable sizes, long format, and recursive listing.
+
 	cd- used to change the current directory
 	cd .. --previous working directory
 	cd . -- back to home directory
+	cd /PATH -->go to that specified path	
+
+	touch filename.txt -- to create a file 	
+
+	cat fileName.txt -- to display the contents of the txt files
+	cat > file1.txt --> creates a file1.txt,and waits for the content to enter in terminal
+	cat fileName1.txt fileName2.txt > filename.txt --> merges two files into a single txt file.
+	cat filename.txt | tr a-z A-Z > fileName1.txt
+	--> the contents in the filename.txt are translated to Uppercase (i.e a-z to A-Z) and stores in another file i.e fileName1.txt
+
+
 	pwd - shows the present working directory details
+	
 	where -- used to know the path of any file/executables
 	ex: where python3
 	C:~\~\~\python3.exe
+	
+	echo -- used to display the contents of variables/attibutes
+	eg: echo $PATH
+	echo "i want to put this in a file" > file.txt
+		-- in above statement, echo stores the result in file.txt file instead displaying on terminal/CL.
 
+	man --> it’s used to display the user manual (documentation) for any command, program, or configuration file.
+	eg: man echo
+	 
+	
